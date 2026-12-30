@@ -1,0 +1,5 @@
+-- Consolidated schema reference: see backend/database/migrations/ for ordered SQL migrations.
+-- Run migrations in order:
+--   1. 001_initial_schema.sql
+--   2. 002_rls_and_storage.sql
+--   3. 003_worker_and_rpc_functions.sql

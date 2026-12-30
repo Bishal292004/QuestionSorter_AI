@@ -1,0 +1,37 @@
+
+# Node dependencies
+node_modules/
+
+# Python virtual environments
+python-worker/venv/
+python-worker/.venv/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+python-worker/.env
+python-worker/.env.*
+
+# Git
+.git/
+.gitignore
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Development artifacts
+coverage/
+.vscode/
+.idea/

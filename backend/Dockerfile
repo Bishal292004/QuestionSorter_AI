@@ -44,7 +44,7 @@ COPY python-worker/ ./python-worker/
 
 # Production defaults
 ENV NODE_ENV=production
-ENV RUN_WORKER_IN_PROCESS=false
+# ENV RUN_WORKER_IN_PROCESS=false
 
 # Render web service port
 EXPOSE 10000
